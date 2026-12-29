@@ -1,0 +1,16 @@
+#library menu
+def menu():
+    print("*"*50)
+    print("library Management System")
+    print("*" * 50)
+    print("\t\t1.Add a Book ")
+    print("\t\t2.Delete a Book")
+    print("\t\t3.Update a Book")
+    print("\t\t4.View Book Details")
+    print("\t\t5.View All Books details")
+    print("\t\t6.Search a Book")
+    print("\t\t7.Issue a Book")
+    print("\t\t8.Return a Book")
+    print("\t\t9.View Issued Books")
+    print("\t\t10.Exit")
+    print("*" * 50)
